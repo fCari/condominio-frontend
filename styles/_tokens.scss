@@ -1,0 +1,91 @@
+// Única fuente de verdad visual. Ningún componente hardcodea colores, radios ni sombras.
+:root,
+[data-theme='light'] {
+  --c-primary: #2563eb;
+  --c-primary-hover: #1d4ed8;
+  --c-primary-soft: #dbeafe;
+  --c-on-primary: #ffffff;
+  --c-navy: #1e3a8a;
+  --c-on-navy: #e8eefc;
+  --c-on-navy-muted: #b6c6ee;
+  --c-navy-hover: rgba(255, 255, 255, 0.1);
+  --c-navy-active: #2563eb;
+  --c-bg: #f3f6fb;
+  --c-surface: #ffffff;
+  --c-surface-2: #f8fafd;
+  --c-text: #0f172a;
+  --c-text-muted: #475569;
+  --c-success: #15803d;
+  --c-warning: #b45309;
+  --c-danger: #b91c1c;
+  --c-success-bg: #dcfce7;
+  --c-warning-bg: #fef3c7;
+  --c-danger-bg: #fee2e2;
+  --c-info: #1d4ed8;
+  --c-info-bg: #dbeafe;
+
+  --border-subtle: 1px solid #e2e8f0;
+  --border-strong: 1px solid #cbd5e1;
+  --border-focus: 2px solid var(--c-primary);
+  --border-dashed: 2px dashed #94a3b8;
+
+  --r-sm: 6px;
+  --r-md: 8px;
+  --r-lg: 12px;
+  --r-xl: 16px;
+  --r-pill: 999px;
+
+  --shadow-1: 0 1px 2px rgba(15, 23, 42, 0.06);
+  --shadow-2: 0 4px 12px rgba(15, 23, 42, 0.08), 0 1px 3px rgba(15, 23, 42, 0.06);
+  --shadow-3: 0 12px 32px rgba(15, 23, 42, 0.16), 0 2px 6px rgba(15, 23, 42, 0.08);
+  --ring-focus: 0 0 0 3px rgba(37, 99, 235, 0.35);
+
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-6: 24px;
+  --sp-8: 32px;
+
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-md: 1rem;
+  --fs-lg: 1.25rem;
+  --fs-xl: 1.75rem;
+
+  --z-sidebar: 10;
+  --z-dropdown: 20;
+  --z-modal: 30;
+  --z-toast: 40;
+  --t-fast: 120ms ease;
+  --t-base: 200ms ease;
+  --sidebar-w: 280px;
+}
+
+[data-theme='dark'] {
+  --c-bg: #0b1220;
+  --c-surface: #111a2c;
+  --c-surface-2: #16213a;
+  --c-text: #e6edf7;
+  --c-text-muted: #94a3b8;
+  --c-primary: #3b82f6;
+  --c-primary-hover: #60a5fa;
+  --c-primary-soft: rgba(59, 130, 246, 0.2);
+  --c-navy: #0f1d3d;
+  --c-success: #4ade80;
+  --c-warning: #fbbf24;
+  --c-danger: #f87171;
+  --c-success-bg: rgba(74, 222, 128, 0.14);
+  --c-warning-bg: rgba(251, 191, 36, 0.14);
+  --c-danger-bg: rgba(248, 113, 113, 0.14);
+  --c-info: #93c5fd;
+  --c-info-bg: rgba(59, 130, 246, 0.2);
+  --border-subtle: 1px solid #1f2b44;
+  --border-strong: 1px solid #2b3a5c;
+  --border-dashed: 2px dashed #3a4a70;
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-2: 0 6px 16px rgba(0, 0, 0, 0.45);
+  --shadow-3: 0 16px 40px rgba(0, 0, 0, 0.6);
+  --ring-focus: 0 0 0 3px rgba(96, 165, 250, 0.45);
+}

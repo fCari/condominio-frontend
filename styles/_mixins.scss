@@ -1,0 +1,27 @@
+@mixin card {
+  background: var(--c-surface);
+  border: var(--border-subtle);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-1);
+}
+@mixin card-interactive {
+  @include card;
+  transition: box-shadow var(--t-base), border-color var(--t-base);
+  cursor: pointer;
+  &:hover { box-shadow: var(--shadow-2); border-color: color-mix(in srgb, var(--c-primary) 40%, transparent); }
+}
+@mixin panel {
+  background: var(--c-surface);
+  border: var(--border-subtle);
+  border-radius: var(--r-xl);
+  box-shadow: var(--shadow-1);
+}
+@mixin focus-ring {
+  outline: none;
+  box-shadow: var(--ring-focus);
+}
+@mixin truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

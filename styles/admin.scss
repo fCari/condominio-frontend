@@ -1,0 +1,21 @@
+.admin {
+& { display: flex; flex-direction: column; min-height: 0; height: 100%; }
+.head { display: flex; align-items: center; gap: var(--sp-4); padding: var(--sp-4) var(--sp-6); border-bottom: var(--border-subtle); background: var(--c-surface-2); flex-wrap: wrap; }
+.counters { display: flex; gap: var(--sp-2); margin-top: var(--sp-2); flex-wrap: wrap; }
+.content { flex: 1 1 auto; overflow-y: auto; padding: var(--sp-6); display: flex; flex-direction: column; gap: var(--sp-4); }
+.drop { padding: var(--sp-6); text-align: center; border: var(--border-dashed); border-radius: var(--r-lg); background: var(--c-surface-2); transition: background var(--t-fast), border-color var(--t-fast);
+  &--over { border-color: var(--c-primary); background: var(--c-primary-soft); } .sel { display: flex; flex-direction: column; align-items: center; gap: var(--sp-2); } .bad { color: var(--c-danger); } }
+.table-wrap { overflow: hidden; }
+.scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; min-width: 520px;
+  th { text-align: left; padding: var(--sp-3) var(--sp-4); font-size: var(--fs-xs); letter-spacing: 0.06em; text-transform: uppercase; color: var(--c-text-muted); background: var(--c-surface-2); border-bottom: var(--border-subtle); }
+  td { padding: var(--sp-3) var(--sp-4); border-bottom: var(--border-subtle); vertical-align: middle; }
+  tbody tr:last-child td { border-bottom: 0; } }
+.actions { text-align: right; white-space: nowrap; }
+.state { display: flex; align-items: center; gap: var(--sp-3); padding: var(--sp-6); &--err { color: var(--c-danger); } }
+.sync { padding: var(--sp-4); display: flex; flex-direction: column; gap: var(--sp-3); }
+.status { display: flex; flex-direction: column; gap: var(--sp-2); }
+.fails { padding-left: var(--sp-4); list-style: disc; font-size: var(--fs-sm); color: var(--c-danger); }
+.vers { display: flex; flex-direction: column; gap: var(--sp-2); li { display: flex; justify-content: space-between; padding: var(--sp-2) var(--sp-3); border: var(--border-subtle); border-radius: var(--r-md); background: var(--c-surface-2); } }
+@media (max-width: 640px) { .head { padding-left: 64px; } .content { padding: var(--sp-4); } }
+}
