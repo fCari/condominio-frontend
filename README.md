@@ -38,3 +38,9 @@ Configura CloudFront para resolver las rutas exportadas de Next.js (`/login`, `/
 `/admin`) a sus archivos HTML, enviar `/api/*` al backend y aplicar las cabeceras de seguridad
 que actualmente configura nginx. La app llama al backend con rutas relativas `/api`; `API_URL`
 solo configura el proxy local de desarrollo y no se necesita al compilar para S3.
+
+## Seguridad de dependencias y código
+Dependabot revisa semanalmente las dependencias de npm y las acciones de GitHub, y propone
+actualizaciones mediante pull requests. CodeQL analiza JavaScript y TypeScript en los pull
+requests y pushes a `main`, además de ejecutar un análisis semanal; los resultados se publican
+en la pestaña **Security** del repositorio.
